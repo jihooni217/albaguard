@@ -1,0 +1,28 @@
+# API 키 — 절대 커밋하지 않음
+.env
+.env.*
+!.env.example
+
+# 의존성·빌드
+node_modules/
+dist/
+build/
+
+# 시스템
+.DS_Store
+Thumbs.db
+__pycache__/
+~$*
+
+# 수업 문서 · 제출본 · 만드는 스크립트는 내 컴퓨터에만 둔다
+CLAUDE.md
+.impeccable/
+docs/팀원_판/
+docs/양식_원본/
+docs/1_기획/
+docs/2_중간발표/
+docs/3_기말/
+docs/ppt/
+docs/report_src/
+docs/screenshots/3x/
+docs/screenshots/phone/
