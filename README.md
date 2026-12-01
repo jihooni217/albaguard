@@ -11,7 +11,7 @@
 | **바로 써 보기** | https://jihooni217.github.io/albaguard/ (폰에서 열고 "홈 화면에 추가") |
 | **시연 영상** | [docs/demo/albaguard-demo.mp4](docs/demo/albaguard-demo.mp4) (2분 30초, 배포된 앱을 실제로 눌러 녹화, 음성 안내) |
 | **기록 확인 페이지** | https://jihooni217.github.io/albaguard/verify.html |
-| **기간** | 2026.10 ~ 2026.11 (대학 수업 SW 기술 창업 프로젝트) |
+| **기간** | 2026.09 ~ 2026.12 (대학 수업 SW 기술 창업 프로젝트) |
 | **맡은 일** | 기획 · 디자인 · 프론트엔드 · 서버 설정 · 배포 · 검증 (이지훈) |
 | **기술** | React 19, Vite, PWA(서비스 워커), localStorage · IndexedDB, Supabase(PostgreSQL · RLS), GitHub Actions · Pages |
 
